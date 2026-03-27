@@ -1,57 +1,50 @@
-const components = {
-    navbar: `
-    <header>
-        <nav class="nav-container">
-            <a href="index.html" class="logo">IT <span>Karin</span></a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="mobile-menu-btn" id="mobile-menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-    </header>
-    `,
-    footer: `
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">IT <span>Karin</span></div>
-            <p>&copy; 2026 Karina Athapa. All Rights Reserved.</p>
-            <div class="social-links">
-                <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                <a href="#"><i class="fab fa-github"></i> GitHub</a>
-                <a href="#"><i class="fas fa-envelope"></i> Email</a>
-            </div>
-        </div>
-    </footer>
-    `
-};
-
 document.addEventListener('DOMContentLoaded', () => {
-    const navPlaceholder = document.getElementById('navbar-placeholder');
-    const footerPlaceholder = document.getElementById('footer-placeholder');
+  const navbarHtml = `
+    <nav>
+      <div class="logo">
+        <a href="index.html">SYSTEL<span>.</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Expertise</a></li>
+        <li><a href="contact.html" class="btn btn-outline" style="padding: 8px 24px;">Let's Talk</a></li>
+      </ul>
+      <div class="menu-btn" style="display: none;">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  `;
 
-    if (navPlaceholder) {
-        navPlaceholder.innerHTML = components.navbar;
-    }
+  const footerHtml = `
+    <footer>
+      <div class="logo" style="margin-bottom: 2rem; display: block;">
+        <a href="index.html" style="color: white; font-size: 2rem;">SYSTEL<span>.</span></a>
+      </div>
+      <p style="max-width: 400px; margin: 0 auto; color: #999;">Empowering IT infrastructure with precision, security, and world-class management across Linux and Microsoft ecosystems.</p>
+      <ul class="footer-links" style="padding-left: 0;">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="socials" style="margin: 2rem 0; font-size: 1.5rem; display: flex; justify-content: center; gap: 1.5rem;">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p style="color: #666; font-size: 0.9rem;">&copy; 2026 SysTel IT Student Portfolio. Built for Cloudflare Pages.</p>
+    </footer>
+  `;
 
-    if (footerPlaceholder) {
-        footerPlaceholder.innerHTML = components.footer;
-    }
+  const navbarPlaceholder = document.getElementById('navbar-placeholder');
+  const footerPlaceholder = document.getElementById('footer-placeholder');
 
-    // Basic mobile menu toggle logic
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
-    
-    if (menuBtn && navLinks) {
-        menuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            menuBtn.classList.toggle('open');
-        });
-    }
+  if (navbarPlaceholder) {
+    navbarPlaceholder.innerHTML = navbarHtml;
+  }
+
+  if (footerPlaceholder) {
+    footerPlaceholder.innerHTML = footerHtml;
+  }
 });

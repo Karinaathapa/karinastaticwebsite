@@ -1,38 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Karina Athapa - IT Portfolio</title>
-    <meta name="description" content="Reach out to Karina for technical discussions or collaboration on IT projects.">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SYSTEL.</title>
+  <meta name="description" content="Get in touch for specialized IT consulting or system administration services.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script defer src="js/components.js"></script>
+  <script defer src="js/main.js"></script>
 </head>
 <body>
 
-    <div id="navbar-placeholder"></div>
+  <header id="navbar-placeholder"></header>
 
-    <main class="contact-main">
-        <section class="container text-center py-5">
-            <h1>Contact Me</h1>
-            <p>I am currently available for new opportunities and technical discussions. Please reach out via my contact form below or through LinkedIn.</p>
-            
-            <form id="contact-form">
-              <input type="text" placeholder="Your Name" required>
-              <input type="email" placeholder="Your Email" required>
-              <textarea placeholder="Your Message" required rows="6"></textarea>
-              <button type="submit" class="btn btn-primary">Send Message</button>
-            </form>
-            
-            <p class="mt-4">Alternatively, you can email me at <strong>karina@yourdomain.com</strong></p>
-        </section>
-    </main>
+  <main>
+    <section class="hero" style="min-height: 50vh; padding-top: 150px;">
+      <div class="hero-content">
+        <h1>Connect <span>Today</span>.</h1>
+        <p>I am available for freelance consulting, partnerships, or full-time opportunities.</p>
+      </div>
+    </section>
 
-    <div id="footer-placeholder"></div>
+    <section style="padding: 100px 10%; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; background: white;">
+      <div class="contact-form">
+        <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Send a Message</h2>
+        <form style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <input type="text" placeholder="Your Name" style="padding: 1rem; border-radius: var(--radius); border: 1px solid #ddd; outline: none; transition: var(--transition);" onfocus="this.style.borderColor='var(--primary-blue)'">
+          <input type="email" placeholder="Your Email" style="padding: 1rem; border-radius: var(--radius); border: 1px solid #ddd; outline: none; transition: var(--transition);" onfocus="this.style.borderColor='var(--primary-blue)'">
+          <textarea placeholder="Tell me about your project" rows="5" style="padding: 1rem; border-radius: var(--radius); border: 1px solid #ddd; outline: none; transition: var(--transition);" onfocus="this.style.borderColor='var(--primary-blue)'"></textarea>
+          <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Inquiry</button>
+        </form>
+      </div>
+      <div class="contact-info" style="padding: 3rem; background: var(--light-gray); border-radius: var(--radius); border: 1px solid rgba(0,0,0,0.05);">
+        <h2 style="margin-bottom: 2rem;">Direct Contact Info</h2>
+        <div style="margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem;">
+          <i class="fas fa-envelope" style="font-size: 1.5rem; color: var(--primary-blue);"></i>
+          <p>it.consult@systel.com</p>
+        </div>
+        <div style="margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem;">
+          <i class="fab fa-linkedin" style="font-size: 1.5rem; color: var(--primary-blue);"></i>
+          <p>linked.com/in/systel-it</p>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+          <i class="fas fa-map-marker-alt" style="font-size: 1.5rem; color: var(--primary-blue);"></i>
+          <p>Global Remote | On-site Support</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-    <script src="js/components.js"></script>
-    <script src="js/main.js"></script>
+  <footer id="footer-placeholder"></footer>
+
 </body>
 </html>
