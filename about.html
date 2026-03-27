@@ -1,55 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About | SYSTEL.</title>
-  <meta name="description" content="Learn more about the journey of an IT student focused on Linux and System Administration.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <script defer src="js/components.js"></script>
-  <script defer src="js/main.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Karina Thapa | Professional IT Journey</title>
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
-  <header id="navbar-placeholder"></header>
+    <main>
+        <section class="hero-page">
+            <div data-aos="fade-up">
+                <span class="hero-tagline">My Story</span>
+                <h1>Who Is <span>Karina Thapa?</span></h1>
+                <p style="max-width: 800px; margin: 2rem auto;">I'm a dedicated IT student currently refining my expertise in system administration and linux distributions. Based in Nepal, I build solutions for modern IT environments using industry-standard tools and frameworks.</p>
+            </div>
+        </section>
 
-  <main>
-    <section class="hero" style="min-height: 60vh; padding-top: 150px;">
-      <div class="hero-content">
-        <h1>Architecting <span>Resilient</span> Systems.</h1>
-        <p>I am an IT Student with a laser focus on infrastructure stability and system efficiency.</p>
-      </div>
-    </section>
+        <section class="vision">
+            <div class="vision-img" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1510511459019-5dee2c147abb?q=80&w=1000" alt="Tech Workplace">
+            </div>
+            <div class="vision-content" data-aos="fade-left">
+                <h2>My Professional Vision</h2>
+                <div class="underline" style="margin: 1.5rem 0;"></div>
+                <p>I aim to become a leading System Administrator, bridging the gap between high-level software requirements and low-level system stability. My background in Server Management allows me to approach problems with a holistic perspective.</p>
+                <ul style="margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+                    <li><i class="fa-solid fa-check" style="color: var(--primary-red); margin-right: 1rem;"></i> 24/7 Server Uptime Advocacy</li>
+                    <li><i class="fa-solid fa-check" style="color: var(--primary-red); margin-right: 1rem;"></i> Security-First Linux Implementations</li>
+                    <li><i class="fa-solid fa-check" style="color: var(--primary-red); margin-right: 1rem;"></i> Streamlined Data Management with MS Office</li>
+                </ul>
+            </div>
+        </section>
+    </main>
 
-    <section style="padding: 100px 10%; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; background: white;">
-      <div class="about-text">
-        <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">My Mission</h2>
-        <p style="font-size: 1.1rem; color: #555; margin-bottom: 1.5rem;">In the rapidly evolving world of IT, infrastructure is the backbone of every enterprise. My goal is to master the art of system administration and server management to build environments that are both secure and scalable.</p>
-        <p style="font-size: 1.1rem; color: #555;">With a deep passion for Linux and the open-source community, I strive to leverage powerful CLI tools to automate the mundane and focus on solving complex architectural challenges.</p>
-      </div>
-      <div class="about-stats" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
-        <div style="background: var(--light-gray); padding: 2rem; border-radius: var(--radius); text-align: center;">
-          <h3 style="color: var(--primary-blue); font-size: 2.5rem; margin-bottom: 0.5rem;">4.0</h3>
-          <p>GPA Focus</p>
-        </div>
-        <div style="background: var(--light-gray); padding: 2rem; border-radius: var(--radius); text-align: center;">
-          <h3 style="color: var(--secondary-red); font-size: 2.5rem; margin-bottom: 0.5rem;">200+</h3>
-          <p>Terminal Hours</p>
-        </div>
-        <div style="background: var(--light-gray); padding: 2rem; border-radius: var(--radius); text-align: center;">
-          <h3 style="color: var(--primary-blue); font-size: 2.5rem; margin-bottom: 0.5rem;">15+</h3>
-          <p>Managed Nodes</p>
-        </div>
-        <div style="background: var(--light-gray); padding: 2rem; border-radius: var(--radius); text-align: center;">
-          <h3 style="color: var(--secondary-red); font-size: 2.5rem; margin-bottom: 0.5rem;">Cert</h3>
-          <p>Professional Track</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer id="footer-placeholder"></footer>
-
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
 </body>
 </html>

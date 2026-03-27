@@ -1,71 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Expertise | SYSTEL.</title>
-  <meta name="description" content="Technical expertise in Linux, System Admin, Server Management, and Microsoft Office tools.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <script defer src="js/components.js"></script>
-  <script defer src="js/main.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Skills | Karina Thapa IT Professional</title>
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
-  <header id="navbar-placeholder"></header>
+    <main>
+        <section class="hero-page">
+            <div data-aos="fade-up">
+                <span class="hero-tagline">My Capabilities</span>
+                <h1>Technical <span>Skill Set.</span></h1>
+                <p style="max-width: 800px; margin: 2rem auto;">I've developed a core set of skills that allow me to manage complex IT environments efficiently, from terminal commands in Linux to managing large datasets in Microsoft Excel.</p>
+            </div>
+        </section>
 
-  <main>
-    <section class="hero" style="min-height: 50vh; padding-top: 150px;">
-      <div class="hero-content">
-        <h1>Technical <span>Expertise</span>.</h1>
-        <p>A breakdown of my hands-on skills and areas of specialization.</p>
-      </div>
-    </section>
+        <!-- Skill Bars Section -->
+        <section class="skill-detail">
+            <div class="skill-group" data-aos="fade-up">
+                <h2>System Administration</h2>
+                <p style="margin: 1.5rem 0 2.5rem; color: var(--text-grey);">Maintaining network infrastructure and managing user environments with precision.</p>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Server Setup & Config</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-blue" style="width: 90%;"></div>
+                    </div>
+                </div>
 
-    <section class="skills-grid" style="padding: 100px 10%; gap: 3rem;">
-      <div class="skill-card">
-        <i class="fab fa-linux"></i>
-        <h3>Linux Mastery</h3>
-        <ul style="list-style: none; color: #555; text-align: left; padding: 0;">
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Shell Scripting (Bash/Zsh)</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Kernel Parametrization</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> User/Group Permissions</li>
-        </ul>
-      </div>
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Active Directory</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-red" style="width: 85%;"></div>
+                    </div>
+                </div>
 
-      <div class="skill-card">
-        <i class="fas fa-server"></i>
-        <h3>Server Management</h3>
-        <ul style="list-style: none; color: #555; text-align: left; padding: 0;">
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Web Server (Nginx, Apache)</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Load Balancing (HAProxy)</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Backup & Recovery strategies</li>
-        </ul>
-      </div>
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Network Security</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-blue" style="width: 95%;"></div>
+                    </div>
+                </div>
+            </div>
 
-      <div class="skill-card">
-        <i class="fas fa-tools"></i>
-        <h3>System Admin</h3>
-        <ul style="list-style: none; color: #555; text-align: left; padding: 0;">
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Active Directory & LDAP</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Virtualization (VMware, VirtualBox)</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Firewall Management (IPTables, UFW)</li>
-        </ul>
-      </div>
+            <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+                <h2>Linux & Terminal</h2>
+                <p style="margin: 1.5rem 0 2.5rem; color: var(--text-grey);">Navigating and commanding the most powerful server operating system with ease.</p>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Ubuntu/CentOS Mastery</span>
+                        <span>92%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-blue" style="width: 92%;"></div>
+                    </div>
+                </div>
 
-      <div class="skill-card">
-        <i class="fas fa-file-invoice"></i>
-        <h3>Microsoft Suite</h3>
-        <ul style="list-style: none; color: #555; text-align: left; padding: 0;">
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Excel Visual Basic (VBA)</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Outlook Power Workflow</li>
-          <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;"><i class="fas fa-check-circle" style="font-size: 1rem; color: var(--secondary-red); margin: 0;"></i> Word template design</li>
-        </ul>
-      </div>
-    </section>
-  </main>
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Shell Scripting (Bash)</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-red" style="width: 88%;"></div>
+                    </div>
+                </div>
 
-  <footer id="footer-placeholder"></footer>
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Package Management</span>
+                        <span>94%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-blue" style="width: 94%;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skill-group" data-aos="fade-up" data-aos-delay="400">
+                <h2>Microsoft Office Suite</h2>
+                <p style="margin: 1.5rem 0 2.5rem; color: var(--text-grey);">Building efficient documentation and reporting workflows for business excellence.</p>
+                
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Excel (VBA/Pivot)</span>
+                        <span>98%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-blue" style="width: 98%;"></div>
+                    </div>
+                </div>
 
+                <div class="skill-bar-container">
+                    <div class="skill-label">
+                        <span>Word (Documentation)</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill-red" style="width: 100%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
 </body>
 </html>

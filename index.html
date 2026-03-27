@@ -1,62 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Karina Thapa | IT Student Portfolio</title>
-  <meta name="description"
-    content="A portfolio highlighting expertise in Linux, Server Management, System Administration, and Microsoft Office solutions.">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <script defer src="js/components.js"></script>
-  <script defer src="js/main.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karina Thapa | IT Specialist & System Administrator</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Karina Thapa, an IT student specializing in Linux, System Administration, Server Management, and Microsoft Office. Providing efficient IT solutions for the modern world.">
+    <meta name="keywords" content="Karina Thapa, System Administration, Linux, Server Management, IT Portfolio, Microsoft Office Expert, Cloudflare Pages">
+    <meta name="author" content="Karina Thapa">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Karina Thapa | IT Specialist Portfolio">
+    <meta property="og:description" content="Professional portfolio representing skills in Linux, System Admin, and Server Mgmt.">
+    <meta property="og:image" content="Assest/hero_bg.png">
+    <meta property="og:url" content="https://karinathapa.pages.dev">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Animation Lib (AOS) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
-
 <body>
 
-  <header id="navbar-placeholder"></header>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content" data-aos="fade-right">
+                <span class="hero-tagline">Solutions Architect & IT Student</span>
+                <h1>Empowering <span>IT Systems</span> with Precision.</h1>
+                <p>Hi, I'm Karina Thapa. I specialize in building robust IT foundations through System Administration, Linux mastery, and expert Server Management. Dedicated to seamless efficiency.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="zoom-in">
+                <img src="Assest/hero_bg.png" alt="System Administration Concept">
+            </div>
+        </section>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <h1>Mastering <span>Linux</span> & IT Infrastructure.</h1>
-        <p>A passionate IT Student specializing in System Administration, Server Management, and scalable Enterprise
-          Solutions.</p>
-        <div class="hero-btns" style="display: flex; gap: 1rem; justify-content: center;">
-          <a href="#projects" class="btn btn-primary">View Expertise</a>
-          <a href="contact.html" class="btn btn-outline">Consult Me</a>
-        </div>
-      </div>
-    </section>
+        <!-- Brief About/Skills Section (Featured) -->
+        <section id="skills">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Core Expertise</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-server"></i>
+                    <h3>Server Management</h3>
+                    <p>Configuration and maintenance of physical and virtual servers. Expertise in Windows and Linux server environments.</p>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-brands fa-linux"></i>
+                    <h3>Linux Mastery</h3>
+                    <p>Profound knowledge in Linux distributions, terminal operations, shell scripting, and system hardening.</p>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-gears"></i>
+                    <h3>System Administration</h3>
+                    <p>Managing network services, user accounts, security policies, and troubleshooting critical system issues.</p>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <h3>Microsoft Office Expert</h3>
+                    <p>Advanced proficiency in Word, Excel, PowerPoint, and Outlook for business documentation and data analysis.</p>
+                </div>
+            </div>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills-grid" style="padding-top: 100px;">
-      <div class="skill-card">
-        <i class="fas fa-server"></i>
-        <h3>System Administration</h3>
-        <p>Configuring and maintaining complex IT systems for optimal performance and high security.</p>
-      </div>
-      <div class="skill-card">
-        <i class="fas fa-cloud"></i>
-        <h3>Server Management</h3>
-        <p>Specialized in server deployment, real-time monitoring, and troubleshooting critical failures.</p>
-      </div>
-      <div class="skill-card">
-        <i class="fab fa-linux"></i>
-        <h3>Linux Mastery</h3>
-        <p>Fluent in command-line automation, shell scripting, and kernel-level configuration.</p>
-      </div>
-      <div class="skill-card">
-        <i class="fas fa-file-invoice"></i>
-        <h3>Office Suite</h3>
-        <p>Advanced productivity and reporting using Microsoft Office tools for business efficiency.</p>
-      </div>
-    </section>
-  </main>
+        <!-- CTA Section -->
+        <section class="cta" style="background: var(--light-grey); border-radius: 40px; padding: 5rem; text-align: center; margin-top: 5rem; margin-bottom: 5rem;">
+            <div data-aos="zoom-in">
+                <h2>Looking for a reliable IT professional?</h2>
+                <p style="margin: 1.5rem 0 2.5rem; max-width: 600px; margin-inline: auto;">I'm ready to bring my technical skills and problem-solving mindset to your next IT project.</p>
+                <a href="contact.html" class="btn btn-primary">Download My CV</a>
+            </div>
+        </section>
+    </main>
 
-  <footer id="footer-placeholder"></footer>
-
+    <!-- JS Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            duration: 1000,
+            once: true,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 </body>
-
 </html>
